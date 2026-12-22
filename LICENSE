@@ -1,9 +1,7 @@
 MIT License
 
-Copyright (c) 2026 meow-ai-arena contributors (original game: engine, rules, maps,
-AI bot programs, scenes, art and data from https://github.com/chen-006/meow-ai-arena)
-Copyright (c) 2026 GiftedScout (desktop port: Electron shell, local multiplayer,
-gamepad support, game UI, settings, packaging and test tooling)
+Copyright (c) 2026 meow-ai-arena contributors
+Copyright (c) 2026 GiftedScout
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
