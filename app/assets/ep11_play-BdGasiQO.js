@@ -1,0 +1,1 @@
+import{s as r}from"./arena-page-C2GLZUtq.js";import"./kit-BrcRK33o.js";import"./arena-Zk4GajrK.js";import"./data-oOJDoELH.js";import"./chars-p1Mh8tZ6.js";import"./engine-DYftCeyV.js";import"./view-Cr3pDVxl.js";import"./three.module-DczfG5Yq.js";r("play");

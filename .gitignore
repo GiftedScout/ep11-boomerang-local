@@ -1,0 +1,16 @@
+# dependencies (restore with `npm install`)
+node_modules/
+
+# build output / local staging
+build/out/
+build/stage/
+build/e2e*.png
+build/e2e.log
+回旋镖大作战/
+
+# misc
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

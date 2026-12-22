@@ -1,0 +1,30 @@
+{
+  "name": "ep11-boomerang-local",
+  "productName": "回旋镖大作战",
+  "version": "1.4.1",
+  "private": true,
+  "description": "Offline desktop edition of the Ep11 Boomerang arena game with free lineup editing and up to 4 local players (keyboard, gamepad, second keyboard)",
+  "author": "GiftedScout",
+  "license": "MIT",
+  "homepage": "https://github.com/GiftedScout/ep11-boomerang-local#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GiftedScout/ep11-boomerang-local.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GiftedScout/ep11-boomerang-local/issues"
+  },
+  "main": "electron/main.js",
+  "scripts": {
+    "start": "electron .",
+    "serve": "node server/static-server.cjs",
+    "test:e2e": "node tools/test-e2e.cjs",
+    "package": "node tools/package.cjs"
+  },
+  "devDependencies": {
+    "@electron/asar": "^4.3.4",
+    "electron": "45.8.2",
+    "playwright-core": "1.66.1",
+    "rcedit": "^5.0.2"
+  }
+}
